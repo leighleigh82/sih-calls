@@ -360,6 +360,21 @@
       "prob": 67,
       "capturedAt": "2026-12-01T08:56:08.300Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/46611526129"
+    },
+    {
+      "eventId": "401937101",
+      "date": "2026-12-06",
+      "start": "2026-12-07T00:00Z",
+      "tbd": false,
+      "game": "LAL @ OKC",
+      "team": "Lakers",
+      "opponent": "Thunder",
+      "usRec": "17-5",
+      "oppRec": "11-11",
+      "isHome": false,
+      "prob": 58,
+      "capturedAt": "2026-12-05T01:44:21.701Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/47463247533"
     }
   ]
 }
