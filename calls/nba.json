@@ -375,6 +375,21 @@
       "prob": 58,
       "capturedAt": "2026-12-05T01:44:21.701Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/47463247533"
+    },
+    {
+      "eventId": "401937115",
+      "date": "2026-12-10",
+      "start": "2026-12-11T03:00Z",
+      "tbd": false,
+      "game": "UTAH @ LAL",
+      "team": "Lakers",
+      "opponent": "Jazz",
+      "usRec": "18-5",
+      "oppRec": "6-18",
+      "isHome": true,
+      "prob": 75,
+      "capturedAt": "2026-12-09T04:04:25.074Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/48225643414"
     }
   ]
 }
