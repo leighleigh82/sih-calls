@@ -60,6 +60,21 @@
       "prob": 60,
       "capturedAt": "2026-12-05T01:44:21.701Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/47463247533"
+    },
+    {
+      "eventId": "401873123",
+      "date": "2026-12-14",
+      "start": "2026-12-15T01:15Z",
+      "tbd": false,
+      "game": "PIT @ JAX",
+      "team": "Steelers",
+      "opponent": "Jaguars",
+      "usRec": "8-4",
+      "oppRec": "8-4",
+      "isHome": false,
+      "prob": 49,
+      "capturedAt": "2026-12-13T05:34:44.068Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/49072288396"
     }
   ]
 }
