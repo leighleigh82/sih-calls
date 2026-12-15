@@ -420,6 +420,21 @@
       "prob": 71,
       "capturedAt": "2026-12-14T04:57:04.760Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/49215809263"
+    },
+    {
+      "eventId": "401910129",
+      "date": "2026-12-16",
+      "start": "2026-12-17T02:30Z",
+      "tbd": false,
+      "game": "LAL @ MIN",
+      "team": "Lakers",
+      "opponent": "Timberwolves",
+      "usRec": "19-6",
+      "oppRec": "20-7",
+      "isHome": false,
+      "prob": 50,
+      "capturedAt": "2026-12-15T11:19:46.399Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/49528027798"
     }
   ]
 }
