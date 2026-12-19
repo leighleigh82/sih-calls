@@ -465,6 +465,21 @@
       "prob": 51,
       "capturedAt": "2026-12-17T18:55:18.751Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/50131755229"
+    },
+    {
+      "eventId": "401910148",
+      "date": "2026-12-19",
+      "start": "2026-12-20T02:00Z",
+      "tbd": false,
+      "game": "LAL @ DEN",
+      "team": "Lakers",
+      "opponent": "Nuggets",
+      "usRec": "21-6",
+      "oppRec": "14-11",
+      "isHome": false,
+      "prob": 56,
+      "capturedAt": "2026-12-19T14:10:59.525Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/50497206144"
     }
   ]
 }
