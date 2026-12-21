@@ -495,6 +495,21 @@
       "prob": 67,
       "capturedAt": "2026-12-20T14:17:20.834Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/50636297438"
+    },
+    {
+      "eventId": "401910167",
+      "date": "2026-12-21",
+      "start": "2026-12-22T03:00Z",
+      "tbd": false,
+      "game": "IND @ LAL",
+      "team": "Lakers",
+      "opponent": "Pacers",
+      "usRec": "22-6",
+      "oppRec": "12-16",
+      "isHome": true,
+      "prob": 66,
+      "capturedAt": "2026-12-21T14:13:35.888Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/50819457899"
     }
   ]
 }
