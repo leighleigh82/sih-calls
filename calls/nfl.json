@@ -90,6 +90,21 @@
       "prob": 67,
       "capturedAt": "2026-12-18T18:44:59.180Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/50363777953"
+    },
+    {
+      "eventId": "401873144",
+      "date": "2026-12-27",
+      "start": "2026-12-27T18:00Z",
+      "tbd": false,
+      "game": "CAR @ PIT",
+      "team": "Steelers",
+      "opponent": "Panthers",
+      "usRec": "8-5-1",
+      "oppRec": "8-6",
+      "isHome": true,
+      "prob": 55,
+      "capturedAt": "2026-12-25T19:12:11.144Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/51834537023"
     }
   ]
 }
