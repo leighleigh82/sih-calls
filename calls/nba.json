@@ -540,6 +540,21 @@
       "prob": 57,
       "capturedAt": "2026-12-24T14:13:17.797Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/51602160154"
+    },
+    {
+      "eventId": "401910206",
+      "date": "2026-12-27",
+      "start": "2026-12-28T02:00Z",
+      "tbd": false,
+      "game": "MEM @ LAL",
+      "team": "Lakers",
+      "opponent": "Grizzlies",
+      "usRec": "23-8",
+      "oppRec": "21-11",
+      "isHome": true,
+      "prob": 56,
+      "capturedAt": "2026-12-26T14:11:08.927Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/51959221400"
     }
   ]
 }
