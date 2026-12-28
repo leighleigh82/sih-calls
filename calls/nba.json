@@ -570,6 +570,21 @@
       "prob": 55,
       "capturedAt": "2026-12-27T14:11:09.445Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/52120707495"
+    },
+    {
+      "eventId": "401910219",
+      "date": "2026-12-29",
+      "start": "2026-12-30T03:30Z",
+      "tbd": false,
+      "game": "HOU @ LAL",
+      "team": "Lakers",
+      "opponent": "Rockets",
+      "usRec": "24-8",
+      "oppRec": "22-9",
+      "isHome": true,
+      "prob": 54,
+      "capturedAt": "2026-12-28T14:14:04.378Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/52312717766"
     }
   ]
 }
