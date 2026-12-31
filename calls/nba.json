@@ -600,6 +600,21 @@
       "prob": 72,
       "capturedAt": "2026-12-30T14:13:29.466Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/52767448112"
+    },
+    {
+      "eventId": "401910232",
+      "date": "2026-12-31",
+      "start": "2027-01-01T01:00Z",
+      "tbd": false,
+      "game": "LAL @ NO",
+      "team": "Lakers",
+      "opponent": "Pelicans",
+      "usRec": "25-8",
+      "oppRec": "8-27",
+      "isHome": false,
+      "prob": 73,
+      "capturedAt": "2026-12-31T14:13:49.921Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/52979648344"
     }
   ]
 }
