@@ -1,0 +1,22 @@
+{
+  "_note": "USC women calls locked before each game (D106). Append-only: the last entry before the start is the official call.",
+  "calls": [
+    {
+      "eventId": "401922073",
+      "date": "2027-01-02",
+      "start": "2027-01-02T22:00Z",
+      "tbd": false,
+      "game": "NU @ USC",
+      "team": "USC women",
+      "opponent": "Northwestern",
+      "usRec": "14-1",
+      "oppRec": "10-6",
+      "isHome": true,
+      "neutral": false,
+      "prob": 87,
+      "method": "strength rating",
+      "capturedAt": "2027-01-01T05:16:17.284Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/53093310739"
+    }
+  ]
+}

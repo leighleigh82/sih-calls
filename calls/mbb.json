@@ -1,0 +1,22 @@
+{
+  "_note": "USC men calls locked before each game (D106). Append-only: the last entry before the start is the official call.",
+  "calls": [
+    {
+      "eventId": "401921782",
+      "date": "2027-01-02",
+      "start": "2027-01-02T19:00Z",
+      "tbd": false,
+      "game": "USC @ IU",
+      "team": "USC men",
+      "opponent": "Indiana",
+      "usRec": "13-2",
+      "oppRec": "14-0",
+      "isHome": false,
+      "neutral": false,
+      "prob": 33,
+      "method": "strength rating",
+      "capturedAt": "2027-01-01T05:16:17.284Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/53093310739"
+    }
+  ]
+}

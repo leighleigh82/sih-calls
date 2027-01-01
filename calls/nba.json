@@ -615,6 +615,21 @@
       "prob": 73,
       "capturedAt": "2026-12-31T14:13:49.921Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/52979648344"
+    },
+    {
+      "eventId": "401910246",
+      "date": "2027-01-02",
+      "start": "2027-01-03T01:00Z",
+      "tbd": false,
+      "game": "LAL @ CHI",
+      "team": "Lakers",
+      "opponent": "Bulls",
+      "usRec": "26-8",
+      "oppRec": "13-20",
+      "isHome": false,
+      "prob": 64,
+      "capturedAt": "2027-01-01T05:16:17.284Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/53093310739"
     }
   ]
 }
