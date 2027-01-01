@@ -105,6 +105,21 @@
       "prob": 55,
       "capturedAt": "2026-12-25T19:12:11.144Z",
       "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/51834537023"
+    },
+    {
+      "eventId": "401873166",
+      "date": "2027-01-03",
+      "start": "2027-01-03T18:00Z",
+      "tbd": false,
+      "game": "PIT @ TEN",
+      "team": "Steelers",
+      "opponent": "Titans",
+      "usRec": "8-6-1",
+      "oppRec": "3-12",
+      "isHome": false,
+      "prob": 70,
+      "capturedAt": "2027-01-01T19:12:02.462Z",
+      "proof": "https://github.com/leighleigh82/leighleigh82-sports-intelligence-hub-new-repo/actions/runs/53185938814"
     }
   ]
 }
